@@ -8,12 +8,15 @@ This is a Python 3 rewrite of [Richard Peng's Kindelabra](https://github.com/ric
 
 | Kindle | Works? |
 |---|---|
-| Kindle 2, Kindle DX | ✅ |
+| Kindle 2, Kindle DX | Untested
 | Kindle 3 / Kindle Keyboard | ✅ (AZW3 books need firmware 3.4 or newer) |
-| Kindle 4 (non-touch) | ✅ |
+| Kindle 4 (non-touch) | Untested
 | Kindle Touch, Paperwhite, Voyage, Oasis, Basic, Scribe and newer | ❌ |
 
 Newer Kindles keep collections in an internal database instead of `system/collections.json`, so no PC tool can edit them over USB (unless the Kindle is jailbroken).
+
+<img width="1672" height="750" alt="image" src="https://github.com/user-attachments/assets/64bed7ec-e15a-4678-84e9-c8f32d2b6884" />
+
 
 ## Getting started
 
