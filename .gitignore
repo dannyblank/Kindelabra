@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary files Kindelabra may leave behind if interrupted
+*.kindelabra-tmp
+*.json.tmp
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
